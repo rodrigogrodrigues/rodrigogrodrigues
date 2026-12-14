@@ -1,4 +1,5 @@
-Olá, me chamo Rodrigo Rodrigues. Software Developer | C# • .NET • SQL.
+Olá, me chamo Rodrigo Rodrigues. 
+Software Developer | React • Next.js • C# • .NET • SQL
 
 ##
 <div style="display: inline_block"><br>
