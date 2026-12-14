@@ -1,4 +1,5 @@
-Software Developer | React • Next.js • C# • .NET • SQL
+
+## Software Developer | React • Next.js • C# • .NET • SQL
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rodrigo-React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
@@ -12,10 +13,11 @@ Software Developer | React • Next.js • C# • .NET • SQL
   <img align="center" alt="Rodrigo-RabbitMQ" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg">
   <img align="center" alt="Rodrigo-MSSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg">
 </div>
- 
+
+##
 
 <div> 
   <a href="https://www.instagram.com/rodrigogrodrigues_" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:rodrigogomesrodrigues.ti@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="mailto:rodrigogomesrodrigues.ti@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/rodrigogomesrodrigues/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
