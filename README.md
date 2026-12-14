@@ -1,7 +1,4 @@
-Olá, me chamo Rodrigo Rodrigues. Atualmente estou estudando Análise e Desenvolvimento de Sistemas, atuando como desenvolvedor de sustentação.
-
-- 🔭 Trabalho com desenvolvimento back-end
-- 🌱 Estudando C# e .Net
+Olá, me chamo Rodrigo Rodrigues. Software Developer | C# • .NET • SQL.
 
 ##
 <div style="display: inline_block"><br>
